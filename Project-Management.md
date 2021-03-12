@@ -1,5 +1,3 @@
-The screenshots below have dates and times included to show the development of this documentation over the assessment period. A number of screenshots don't show anything in the In Progress list as I usually moved a new card into the list in the morning then move it to Completed once I have finished the card by the end of the day, and most of these screenshots have been taken at the end of the day as seen by the included times.
-
 ### Friday, Feb 12, 5:17pm
 
 ![Trello Screenshot 1](docs/project_management/project_management_1.png)
